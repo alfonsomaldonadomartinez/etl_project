@@ -1,0 +1,4 @@
+transaction_id,customer_id,product_id,quantity,timestamp
+T001,C101,P501,2,2025-10-17 10:00:00
+T002,C102,P502,5,2025-10-17 10:05:00
+T003,C103,P503,1,2025-10-17 10:10:00

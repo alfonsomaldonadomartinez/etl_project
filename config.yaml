@@ -1,0 +1,19 @@
+data:
+  csv_path: "sales_transactions.csv"
+  table_name: "sales"
+
+database:
+  type: "sqlite"
+  database: "sales_database.db"
+
+logging:
+  file: "log.txt"
+
+encryption:
+  enabled: false
+  fields: ["customer_id", "product_id"]
+  key_source:
+    # env_var: "FERNET_KEY"
+    key_file: "my_key"
+schema:
+  auto_add_columns: true
